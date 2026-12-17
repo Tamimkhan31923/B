@@ -1,0 +1,6 @@
+{
+  "name": "PrimeWA",
+  "description": "Android 5.0+ WhatsApp Web companion powered by embedded GeckoView 143 with Desktop mode and WebRTC voice/video call support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

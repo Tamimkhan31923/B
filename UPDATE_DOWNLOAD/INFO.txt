@@ -1,0 +1,8 @@
+PrimeWA Debug APK (Samsung Galaxy Grand Prime Edition)
+File: app-debug.apk (99.1 MiB / 103.9 MB, armeabi-v7a only)
+Target: Android 5.0+ (minSdk 21)
+Signing: APK Signature Scheme v1 + v2 + v3 (debug.keystore)
+
+If the web File Explorer still shows a red (!) next to app-debug.apk due to
+browser/server single-file size limits, download via the Settings (gear) or
+Export menu in the top-right corner of AI Studio.
